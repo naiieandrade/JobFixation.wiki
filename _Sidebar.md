@@ -1,4 +1,6 @@
-![Escola X Logo](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/Logo_Escola_X.jpg)
+![Escola X Logo](https://raw.githubusercontent.com/wiki/JobFixation/images/Logo_Escola_X.jpg)
+
+<img src="https://raw.githubusercontent.com/wiki/fga-gpp-mds/2017.1-Escola-X/images/pcilogo.png" >
 
 ### Release 02
 
