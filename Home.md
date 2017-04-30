@@ -1,1 +1,16 @@
-Welcome to the JobFixation wiki!
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/naiieandrade/JobFixation/images/logopci.jpg" width="350px")
+</p></br>
+
+## Job Fixation
+
+Bem vindo à Wiki do Job Fixation da área mais linda da <a href="">PCI</a> : <b>Organização e Processos</b>! 
+
+## Equipe de Organização e Processos
+
+| Nome |   E-mail  |   Github  |  
+|---|---|--- |
+|Ana Carolina|ana.carolina@projetosintegrada.com.br|[@carol]()|  
+|Pedro Henrique|pedro.britto@projetosintegrada.com.br|[@ph]()|  
+|Naiara Andrade|naiara.andrade@projetosintegrada.com.br|[@naiieandrade](https://github.com/naiieandrade)|   
+|Stéfanny|stefanny@projetosintegrada.com.br|[@Stee]()| 
