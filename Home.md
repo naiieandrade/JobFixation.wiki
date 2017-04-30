@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/naiieandrade/JobFixation/images/logopci.jpg" width="350px")
+<img src="https://raw.githubusercontent.com/wiki/naiieandrade/JobFixation/images/logopci.png" width="350px")
 </p></br>
 
 ## Job Fixation
