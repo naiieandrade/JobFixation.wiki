@@ -21,7 +21,7 @@
 * [[Atividades]]
   - [Cronograma](https://github.com/naiieandrade/JobFixation/wiki/Cronograma-S1)
 * [[Retrospectiva]]
-* [[Postmortem]]
+* [Postmortem](https://github.com/naiieandrade/JobFixation/wiki/Postmortem-S1)
 
 ## Job Fixation 2
 
