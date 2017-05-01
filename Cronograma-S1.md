@@ -2,11 +2,11 @@
 
 | Dia | Data |Atividades  |  Orientação  |   
 |:---:|:---:|---|--- |
-|**01**|03/05| Valores   <br/> Alinhamento |Naiara, Pedro|  
-|**02**|05/05|Mapeamento de Processos|Pedro, Stefanny|  
-|**03**|08/05|ultra10vascaino@gmail.com|Naiara, Pedro| 
-|**04**|10/05|camelonaiara@gmail.com|Naiara, Pedro|   
-|**05**|12/05|guin-hu@hotmail.com|Pedro, Steffany|  
-|**06**|15/05|guin-hu@hotmail.com|Naiara, Pedro|  
-|**07**|17/05|guin-hu@hotmail.com|Naiara, Pedro|  
+|**01**|22/05| Valores   <br/> Alinhamento |Naiara, Pedro|  
+|**02**|24/05|Mapeamento de Processos|Naiara, Pedro|  
+|**03**|26/05||Pedro, Stefanny| 
+|**04**|29/05||Naiara, Pedro|   
+|**05**|31/05|Apresentação dos Cases|Naiara, Pedro|  
+|**06**|02/06|Case em Grupo|Pedro, Stefanny|  
+|**07**|05/06| Restrospectiva <br/> Case em Grupo|Naiara, Pedro|  
 
