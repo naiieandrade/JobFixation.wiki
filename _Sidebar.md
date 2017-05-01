@@ -13,8 +13,11 @@
 * [[Indicadores]]
 * [[Métricas]]
 * [[Scrum, XP e Kanban]]
+* [[Externalização de Conhecimento]]
 * [[Retrospectiva]]
 * [[Postmortem]]
+* [[Sugestões]]
+
 
 ## Job Fixation 1
 
