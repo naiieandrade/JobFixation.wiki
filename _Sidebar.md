@@ -12,7 +12,7 @@
 * [[Planejamento Operacional]]
 * [[Indicadores]]
 * [[Métricas]]
-* [[Scrum, XP e Kanban]]
+* [[Scrum e Kanban]]
 * [[Externalização de Conhecimento]]
 * [[Retrospectiva]]
 * [[Postmortem]]
