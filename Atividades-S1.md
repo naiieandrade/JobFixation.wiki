@@ -2,7 +2,7 @@
 |---|---|--- |
 |Clara|ana.carolina@projetosintegrada.com.br|[@carol]()|  
 |Carolina|pedro.britto@projetosintegrada.com.br|[@ph]()|  
-|Guilherme|naiara.andrade@projetosintegrada.com.br|[@naiieandrade](https://github.com/naiieandrade)|   
+|Guilherme|naiara.andrade@projetosintegrada.com.br|[@guilhermemarques98](https://github.com/guilhermemarques98)|   
 |Walter|stephanie.tabata@projetosintegrada.com.br|[@Stee]()| 
 |Taynah|stephanie.tabata@projetosintegrada.com.br|[@Stee]()| 
 |Marina|stephanie.tabata@projetosintegrada.com.br|[@Stee]()| 
