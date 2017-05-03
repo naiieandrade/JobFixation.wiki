@@ -1,0 +1,1 @@
+* Alinhar área de negócios
