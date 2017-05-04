@@ -10,14 +10,14 @@
 
 | Nome | #1 | #2 | #3 | #4 | #5 | #6 | #7
 |---|---|--- | --- | ---|---|---|---|
-|Clara| 👍  |   |  |   |  |  |  |
-|Carolina|  |   |    |   |  |  |  |
-|Guilherme| 😛  |  |    |   |  |  |  |
-|Walter| 😄  |   |   |   |  |  |  |
-|Taynah| 😫  |  |   |   |  |  |  |
-|Marina| 👍 |  |   |   |  |  |  |
-|Pedro| 😪 |  |   |   |  |  |  |
-|Naiara | 😁   |  |   |   |  |  |  |
+|Clara| 👍 :+1:   |   |  |   |  |  |  |
+|Carolina| :grimacing:  |   |    |   |  |  |  |
+|Guilherme| 😛 :smile:  |  |    |   |  |  |  |
+|Walter| 😄 :stuck_out_tongue:   |   |   |   |  |  |  |
+|Taynah| 😫 :smile: |  |   |   |  |  |  |
+|Marina| 👍  :+1:  |  |   |   |  |  |  |
+|Pedro| 😪  :tired_face: |  |   |   |  |  |  |
+|Naiara | 😁 :grin:   |  |   |   |  |  |  |
 
 
 
