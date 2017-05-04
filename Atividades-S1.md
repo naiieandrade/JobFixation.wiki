@@ -18,3 +18,7 @@
 |Marina| 👍 |  |   |   |  |  |  |
 |ph| 😪 |  |   |   |  |  |  |
 |nai | 😀  |  |   |   |  |  |  |
+
+
+
+http://go2.com.br/tag/emojis/
