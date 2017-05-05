@@ -7,3 +7,6 @@
 [FunRetrospectives](http://www.funretrospectives.com/)
 
 [Kanban 101: How to Use Kanban Boards to Manage Your Next Project](https://zapier.com/learn/project-management/kanban-board/)
+
+
+yuoyjityuit5y
