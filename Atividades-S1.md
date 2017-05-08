@@ -10,12 +10,12 @@
 
 | Nome | #1 | #2 | #3 | #4 | #5 | #6 | #7
 |---|---|--- | --- | ---|---|---|---|
-|Clara| 👍 :+1:   | 😟 worried  |  |   |  |  |  |
+|Clara| 👍 :+1:   | 😟 worried  | :laughing:  |   |  |  |  |
 |Carolina| :grimacing:  | 😟  worried  |    |   |  |  |  |
-|Guilherme| 😛 :smile:  | 😟  worried  |    |   |  |  |  |
+|Guilherme| 😛 :smile:  | 😟  worried  |  :cold_sweat:   |   |  |  |  |
 |Walter| 😄 :stuck_out_tongue:   |    |   |   |  |  |  |
-|Taynah| 😫 :smile: | 😘  kiss heart |   |   |  |  |  |
-|Marina| 👍  :+1:  | 😟  worried |   |   |  |  |  |
+|Taynah| 😫 :smile: | 😘  kiss heart | :grin:  |   |  |  |  |
+|Marina| 👍  :+1:  | 😟  worried |  :sweat_smile:  |   |  |  |  |
 |Pedro| 😪  :tired_face: |  |   |   |  |  |  |
 |Naiara | 😁 :grin:   | 😀  griniig |   |   |  |  |  |
 | Ednaldo  |  |  👽  alien  |   |   |  |  |  |
