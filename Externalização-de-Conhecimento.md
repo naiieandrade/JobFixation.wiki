@@ -57,26 +57,26 @@ A Whirlpool (que no Brasil detém as marcas Brastemp e Consul) costuma visitar a
 FONTE: https://luizhlaraujo.wordpress.com/tag/lentes/
 http://www.inovacaoeestrategia.com.br/2014/06/quando-as-4-lentes-de-inovacao-encontram-o-planejamento-estrategico/
 
-#TAYNAH
+# TAYNAH
 
-##BIOHACKING
+## BIOHACKING
 
-###Biohacking é a prática de hackear o próprio organismo com o objetivo de melhorar a performance. A palavra biohacking combina o prefixo bio, que significa vida, com hacking, que vem da computação.A expressão é uma combinação de estudos biológicos com a chamada cultura hacker. Um biohacker utiliza também de tecnologia de ponta na sua busca por entender e modificar a composição organismos e códigos genéticos, de forma a explorar mais a capacidade do corpo e criar super-humanos.
+### Biohacking é a prática de hackear o próprio organismo com o objetivo de melhorar a performance. A palavra biohacking combina o prefixo bio, que significa vida, com hacking, que vem da computação.A expressão é uma combinação de estudos biológicos com a chamada cultura hacker. Um biohacker utiliza também de tecnologia de ponta na sua busca por entender e modificar a composição organismos e códigos genéticos, de forma a explorar mais a capacidade do corpo e criar super-humanos.
 A maior parte dos biohackers tem seu foco na produtividade dos seres humanos. Estão em busca de resultados superiores em termos de rentabilidade, aproveitamento das horas de sono, e até mesmo da possibilidade de visão noturna e correção de outros problemas oculares como a cegueira.As pesquisas dos biohackers são feitas, na maioria das vezes, de forma independente e até mesmo caseira. Não estão necessariamente dentro de grandes laboratórios biogenéticos, mas dentro de seus quartos ou garagens, como é próprio da cultura hacker. 
 
-Existem basicamente duas grandes vertentes:
+## Existem basicamente duas grandes vertentes:
 Abordagem interventiva: é a prática de melhorar o próprio corpo com o uso de implantes que melhorem a sua capacidade. Isso vai desde a mulher que implanta um chip no braço que libera anticoncepcional periodicamente até gente que injeta uma substância nos olhos para ter uma visão noturna. Esses biohackers são conhecidos como Grinders.
 Abordagem não interventiva: é o uso de elementos externos para melhorar a sua performance. Podem ser áudios binaurais para aumentar a concentração, luz azul para dormir mais profundamente, jejum intermitente para aumentar os níveis de energia etc.
 Irei dar destaque para o que é possível fazer sem implantes, buscando práticas e descobertas que foram testadas pelos próprios biohackers – que funcionaram com a bioquímica deles, podendo os resultados variar de pessoa para pessoa.Muitos biohackers trabalham com: nutrição, meditação, sono, enfim, saúde. A melhor performance que você vai conseguir obter com o teu corpo só será conquistada masterizando a tua saúde com vitaminas, técnicas e conhecimento.
 
-Alimentação
+## Alimentação
 
 Alimentos industrializados são repletos de açúcar, conservantes químicos e outras substâncias que acabam com nossa saúde e reduzem sensivelmente a nossa performance. Hackear a sua dieta significa escolher cuidadosamente e consumir adequadamente os alimentos que vão melhorar exponencialmente a sua saúde, o seu foco, a sua produtividade, baseado na ciência e na sua condição genética.
 Hoje qualquer pessoa pode no Brasil, pode fazer um teste de ressonância ou ainda testar o próprio DNA (Food Detective)  contra mais de 220 alimentos para saber quais deles são mais bem tolerados pelo organismo.
 Segundo o Dr. Tom O’Bryan, o nosso cérebro e o nosso sistema digestivo estão intimamente interconectados. Se você tem algum tipo de intolerância e mesmo assim consome o alimento, sofre com inflamações. E inflamações deixam nosso cérebro mais lerdo. Por mais interessante que sejam os artefatos tecnológicos, não existe nenhuma variável mais poderosa do que a alimentação quando se está tentando controlar o corpo para atingir o resultado desejado. O mais eficiente hack para melhorar sua saúde, ter mais energia e manter-se com baixo percentual de gordura corporal é trocar a fonte primária do seu corpo de carboidratos para gorduras.
 Outro hack muito utilizado para ter mais foco é praticar o jejum intermitente uma vez por semana, seguindo protocolos como o descrito no livro Eat, Stop, Eat, do Brad Pilon.
 
-Sono
+## Sono
 
 Esqueça os remédios para dormir e seus efeitos colaterais. A abordagem do biohacking para ter uma melhor noite de sono inclui evitar a exposição à luz branca horas antes de dormir, o uso de aplicativos para mudar a radiação do computador e do celular, eliminar a cafeína depois das 14h, usar suplementos de magnésio e filtros contra emissões eletromagnéticas.
 Um bom protocolo para começar é:
@@ -90,9 +90,10 @@ Pela abordagem biohacker, a qualidade do sono é muito mais importante do que a 
 O principal ponto do sono é que ele permite que nossos órgãos se regenerem e que nosso cérebro limpe as toxinas acumuladas durante o dia.
 
 Essas técnicas de biohacking voltadas para o cérebro, inclusive, recebem o nome de neurohacking .
-Seguem 8 dicas de biohacking abaixo:
+## Seguem 8 dicas de biohacking abaixo:
 
-1. BULLETPROOF COFFEE
+## 1. BULLETPROOF COFFEE
+
 Começar o dia com um café bulletproof – e apenas isso. O Dave Asprey cita no livro “Bulletproof: a dieta à prova de balas“, que o café deve ser tomado logo ao acordar, e depois disso, você só vai comer no almoço. Nos primeiros 3 dias, dá uma vontade louca de comer algo 2 horas depois, não te preocupa, é pura força do hábito. Resolve a vontade com 2 copos d’água e segue a vida. Nos próximos dias, vou publicar um vídeo de como faço o meu café diariamente há mais de 60 dias. O processo é simples, e o mais importante é a qualidade dos ingredientes. Se você procurar no Youtube, vai encontrar gente fazendo de qualquer jeito, com qualquer ingrediente: não faça por favor. Anota a lista e o método:
 o	Café Orgânico (em pó ou grão – eu comecei com café em pó, comprei um moedor elétrico e hoje compro em grão e moo () na hora.
 o	Manteiga Ghee (ela é mais cara que a manteiga normal, pois passa por um processo para retirada de impurezas, inclusive a caseína, ou seja, ela pode ser usada por alérgicos a leite). Se você não tiver condições ou não encontrar na sua cidade, pode usar manteiga normal, sem sal. Lembrando que quanto mais puro o ingrediente, melhor o resultado.
@@ -106,14 +107,18 @@ o	Juntar duas colheres de sopa de óleo MCT
 o	Bater com um mixer ou liquidificador
 o	Beber tudo!
 Segundo especialistas em café, quanto mais puro o café, menos amargo ele fica. Evite usar o açúcar, pois vai interferir na insulina, quebrando a lógica do funcionamento metabólico do café. O resultado desse café é um café com gosto amanteigado, variando o sabor de acordo com a qualidade do grão.O Dave Asprey transformou o café bulletproof em um negócio e hoje vende no site dele, centenas de variações do produto. 
-2. OVOS
+
+## 2. OVOS
+
 É largamente conhecido que o consumo de gorduras saturadas provoca o aumento do colesterol sanguíneo. O ovo contém quantidades muito baixas de gorduras saturadas (1,5g das 5,5g de gorduras insaturadas). Apesar dos resultados dos últimos 30 anos de pesquisas nunca terem comprovado a relação entre o consumo de ovo e as doenças cardíacas, muitos evitam ovos por medo do colesterol. Um Estudo realizado em 2007 – com 9.500 pessoas – reportado no “Medical Science Monitor”, demonstrou que o consumo de um ou mais ovos por dia não aumentou o risco de doenças do coração ou infarto entre adultos saudáveis, e que o consumo de ovos pode estar relacionado com a redução da pressão sangüínea. Os pesquisadores concluíram que a recomendação genérica para limitar o consumo do ovo pode estar distorcida, particularmente quando as contribuições nutricionais do ovo são consideradas. Por que comer ovos?
 o	Nutrição: Um ovo contém 13 nutrientes essenciais em quantidades variadas, necessários ao bom funcionamento do organismo, incluindo proteínas de alto valor biológico, colina, ácido fólico, ferro e zinco. Tudo isso com apenas 75 calorias. Ovos são importantes para as dietas de emagrecimento, força muscular, funcionamento do cérebro, a saúde dos olhos e muito mais. Um ovo grande contém 6 g de proteínas, quase metade delas na gema. Tem 4,5 g de gorduras (7% das necessidades diárias). Somente um terço dessa gordura é saturada. Não contém gordura trans.
 o	Controle de peso: as proteínas de alta qualidade dos ovos contribuem para a sensação de saciedade prolongada e para manter a energia do organismo.  
 o	Gestação saudável: a gema do ovo é excelente fonte de colina, nutriente essencial que contribui para o desenvolvimento do sistema nervoso central do feto, importante para a prevenção de anomalias fetais. Dois ovos provêm cerca de 250 miligramas de colina, ou seja, metade das necessidades diárias para uma mulher gestante ou amamentando.  
 o	Função cerebral: a Colina também é muito importante para a função cerebral em adultos, mantendo a estrutura das membranas celulares. É componente-chave para a neuro-transmissão, que é responsável por transmitir as “mensagens” do cérebro através dos nervos para os músculos. 
 o	Saúde da visão: luteína e zeaxantina, dois antioxidantes encontrados no ovo, ajudam a prevenir a degeneração macular, que é a causa principal da cegueira nos idosos. Apesar de possuir quantidade pequena dos dois nutrientes, pesquisas demonstram que a luteína dos ovos é mais biodisponível que a luteína de outros alimentos. 
-3. OUVIR SONS BINEURAIS
+
+## 3. OUVIR SONS BINEURAIS
+
 Para aprofundar o áudio como um biohack, é importante entender como o cérebro funciona em um nível elevado.
 Seu cérebro tem 100 bilhões de neurônios que usam a eletricidade para falar uns com os outros. A qualquer momento, milhões de neurônios estão falando ao mesmo tempo, o que produz uma grande quantidade de atividade elétrica. Quando esta atividade é medida com um eletroencefalograma, o resultado é um padrão de ondas chamadas de ondas cerebrais.
 A frequência destas ondas cerebrais depende do que você está fazendo.
@@ -131,7 +136,9 @@ Felizmente existe uma forma simples de atingir o estado alfa, basta ouvir com so
 Este processo consiste basicamente em aplicar estímulos auditivos em ambos os ouvidos. A ideia é tocar um tom num ouvido e outro tom, ligeiramente diferente, no outro ouvido. Ao processar estes dois tons captados pelo ouvido direito e esquerdo, o cérebro assimila a diferença entre os mesmos e, num efeito de harmonização, entra nesta frequência. Ou seja, se o nosso ouvido esquerdo captar um som com uma frequência de 97 Hz e o direito captar um som com uma frequência de 103 Hz, o nosso cérebro irá percepcionar um diferencial de 6Hz e assim entrará nesta frequência, que se enquadra no intervalo de ondas Theta.
 De igual forma o nosso comportamento começará gradualmente a alterar-se, entrando num estado de profundo relaxamento e sono.
 Ao escutarmos estes sons binaurais podemos percepcionar um tom ondulante (uma espécie de wha wha). O fantástico é que este tom ondulante não está sendo transmitido pelos fones de ouvido, este efeito de vibração é na verdade uma criação da nossa mente, ao sintetizar os dois sons. Quando escutamos um tom num ouvido e outro tom, ligeiramente diferente, no outro ouvido, os hemisférios do nosso cérebro ficam sincronizados e é esta sincronização que produz o tom ondulante.
-4. VITAMINA D GRÁTIS
+
+## 4. VITAMINA D 
+
 Para você produzir de forma segura a vitamina D, tome banho de sol de 15 a 20 minutos por dia, sem o uso de protetor solar. Para você que tem a pele morena ou negra, o tempo deve ser de 40 minutos a 1 hora por dia, pois quanto mais escura for a sua pele, mais difícil será a absorção de vitamina D.
 A principal fonte de vitamina D para o corpo é produzida na pele, pois os alimentos como fígado e peixes não conseguem fornecer a quantidade mínima diária necessária deste nutriente.
 O melhor horário para se tomar sol é depois das 11h da manhã até as 14:00h da tarde. Tome cuidado e evite se expor por longos períodos nos horários mais quentes do dia, entre 12h e 15h.
@@ -140,25 +147,34 @@ o	Fortalecimento das articulações e ossos, através da vitamina D produzida pe
 o	Redução da depressão, pois ajuda o cérebro na produção de serotonina, que é uma substância natural anti-depressiva;
 o	Promove bem-estar e relaxamento, por causa do aumento da temperatura, que faz os músculos relaxarem e facilita a circulação sanguínea;
 o	Prevenção de alguns tipos de câncer, como: mama, próstata, ovários e principalmente no cólon, pois reduz os efeitos da mutação das células.
-5. POTENCIALIZAR O SONO
+
+## 5. POTENCIALIZAR O SONO
+
 O nosso organismo possui um relógio biológico em nosso cérebro, que regula o ciclo-cardiano, ou ciclo sono-vigília, que é responsável por várias funções em nosso metabolismo.
 O ciclo cardiano é o nosso determinador de quando é hora de ser produtivo e ficar acordado e quando ficar com sono e dormir.
 Esse ciclo é auto-regulado periodicamente por sinais externos, como a luz do dia e a escuridão da noite. O problema é que ultimamente, a popularização das lâmpadas eletrônicas brancas, acabam emitindo luz azul e enganando o ciclo cardiano.
 Quando chega o anoitecer, a glândula Pineal do nosso cérebro, secreta o hormônio melatonina, que é responsável por sinalizar para o nosso corpo, que está no momento de “ficar cansado” e dormir. A luz azul dos dispositivos (lâmpada branca, monitor, celular, tablet) inibem a produção de melatonina, evitando que o nosso corpo perceba que é a hora de dormir reduzindo a quantidade e qualidade de sono.
 A forma mais simples de bloquear a luz azul é usar um óculos com lentes alaranjadas a partir das 20h, uma vez que ele bloqueia qualquer luz diferente da laranja, evitando que o cérebro receba a informação errada para repassar para o ciclo cardiano.
 O iPhone, no IOS 9.3, já vem com um recurso de “night shift” onde ele reduz a intensidade da claridade da tela e deixa a tela amarelada, justamente visando dar esse efeito. No Android, o aplicativo Twilight faz o mesmo efeito. Em compuadores e notebooks, recomenda-se usar o software f.lux para redução da claridade e ajuste de cor.
-6. BEBA ÁGUA ALCALINA
+
+## 6. BEBA ÁGUA ALCALINA
+
 Para entender a água alcalina é preciso entender sobre ácidos e alcalinos (equilíbrio ácido base). É essencial para o nosso corpo manter um pH no sangue entre 7,35 e 7,45 para estarmos saudáveis. Mas o que é pH? Segundo o Médico Nutrólogo Dr. José Irineu Golbspan, o corpo humano é uma grande máquina que precisa produzir energia para funcionar, ou seja, precisa consumir elétrons para funcionar. No nível celular, quando consumimos elétrons, sobram os prótons. O próton mais simples é o H+. No pH se mede a quantidade de prótons (íons H+). Quanto mais prótons temos, menor é o pH e mais ácido é o meio. Quando nosso corpo gasta energia, nós consumimos elétrons, temos excesso de prótons e o nosso organismo acidifica.
 Nós precisamos eliminar este excesso de ácido que é prejudicial à saúde. Isto é feito através da urina, quando eliminamos ácido úrico, através da respiração, quando eliminamos ácido carbônico na forma de CO2, através do estômago quando eliminamos ácido clorídrico e através da transpiração – portanto somos uma grande máquina que produz energia (consumindo elétrons) e uma grande máquina de eliminar ácidos.
 Importante saber que as doenças degenerativas (que vem naturalmente com a idade) se desenvolvem em meio ácido. Quando comemos e tomamos líquidos ácidos, comuns ao nosso cotidiano (ex: refrigerantes, produtos industrializados, frituras, etc), temos mais dificuldade em eliminar o excesso de ácido e estamos mais propícios a desenvolvermos essas doenças. O principal órgão que elimina ácidos é o rim. Para o rim funcionar adequadamente, precisamos tomar muita água. Mas qual água devemos tomar? Uma água ácida que faz com que o nosso organismo acidifique mais e tenha que eliminar mais ácidos, ou uma água alcalina que facilita a eliminação dos metabólitos ácidos e neutraliza o excesso de prótons produzidos? Pelo menos 6 copos de água alcalina diariamente.
 E como você encontra água alcalina? Existem filtros específicos que alcalinizam a água, basta você pesquisar o que fica mais próximo para sua aquisição.
-7. MEDITAR
+
+
+## 7. MEDITAR
+
 Para alterar onde direcionamos nossa atenção, precisamos nos tornar conscientes de nossa atenção. Então, podemos criar conscientemente os estados internos, comportamentos, sentimentos, situações e sentido que desejamos.
 A meditação é o caminho experimentado e verdadeiro a consciência expandida.
 Existem métodos avançados de meditação, como neurofeedback e 40 anos de Zen, mas a meditação é sempre acessível e livre.
 Comece com a meditação.
 Tim Ferriss tem uma regra geral sobre a meditação: quanto menos tempo você acha que tem a meditar, mais tempo você precisa gastar meditando.
-8. BANHO GELADO
+
+## 8. BANHO GELADO
+
 Sempre que criamos desconforto conosco, é o começo do nosso desenvolvimento. É quando saímos do nosso conforto comum e partimos para algo desconhecido, até então não trilhado, ou por algo que já passamos, mas não conseguimos resolver. Qualquer situação desagradável é uma oportunidade de aprendizado, seja para ultrapassar esse limite que você mesmo se coloca, como para treinar para um dia passar com louvor por essa situação.
 Banhos frios tem provado ter um efeito surpreendente em sua saúde e bem-estar. Algo tão simples pode realmente ter uma grande melhoria na sua vida. Assim, agora você não só vai aprender os 15 benefícios de banhos frios, mas como realmente ganhar coragem para começar a praticar, por que é preciso muita coragem.
 Para te ajudar a criar coragem, dá uma lida em 15 benefícios:
