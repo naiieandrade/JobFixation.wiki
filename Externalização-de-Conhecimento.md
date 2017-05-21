@@ -250,8 +250,12 @@ Os feedbacks que os clientes dão sobre os produtos ofertados é o principal ind
 4. Valor monetário:
     
 Definir um valor monetário para a oferta é uma tarefa árdua. De um lado ele precisa se sustentar e manter a sua operação rodando, de outro ele precisa descobrir uma faixa de preço aceitável que cliente esteja disposto a pagar. A pergunta a ser feita que nortearia a ação a ser praticada é “Você iria adquirir a sua oferta pelo preço que está querendo praticar? “ Com a resposta da primeira pergunta, perguntar-se “O valor praticado é suficiente para gerar lucro? ”.
-    
-    A questão é que, questionar, se colocando no lugar de cliente do produto ou serviço, também se trata de uma forma de alinhar a estratégia de forma mais simples e direta, por proporcionar perceber os pontos de melhoria a serem analisados. Podendo assim equilibrar a quantidade de energia despendida em captar receitas e cuidar do planejamento estratégico da empresa. Portanto, esse questionamento deve ser sempre feito. Mesmo após a consolidação da empresa. Pensar como cliente do próprio negócio ajuda a buscar sempre a melhora da oferta, além de realinhar a empresa caso essa se perca em meio aos inúmeros obstáculos encontrados no mundo da gestão.
+
+A questão é que, questionar, se colocando no lugar de cliente do produto ou serviço, também se trata de uma forma de alinhar a estratégia de forma mais simples e direta, por proporcionar perceber os pontos de melhoria a serem analisados. Podendo assim equilibrar a quantidade de energia despendida em captar receitas e cuidar do planejamento estratégico da empresa. Portanto, esse questionamento deve ser sempre feito. Mesmo após a consolidação da empresa. Pensar como cliente do próprio negócio ajuda a buscar sempre a melhora da oferta, além de realinhar a empresa caso essa se perca em meio aos inúmeros obstáculos encontrados no mundo da gestão.
+
 
     Fonte: http://blog.luz.vc/tendencias/voce-seria-cliente-da-sua-propria-empresa/
+
+    
+    
 
