@@ -227,6 +227,7 @@ FALTA UMA IMAGEM AQUI
 
    A fase de “luta” de uma empresa pode ser caracterizada como a fase empreendedora em que o principal objetivo é alavancar a empresa. Nesse momento é comum encontramos quadros onde o empresário se vê em um dilema entre concentrar o seu foco em vender e captar receita ou pensar estrategicamente, desenhar processos e contratar as pessoas certas para ajudar. Entretanto é necessário ter a percepção de que não necessariamente essas duas opções são excludentes. Análise SWOT, SWOT cruzada, análise 5w2h, OKR, BSC e por ai vai, são, de fato, ótimos mecanismos que auxiliam a formulação de uma estratégia empreendedora capaz de otimizar resultados. Entretanto muitas vezes a busca por uma boa gestão, ao contrário do que se pensa, não se limita a conceitos e teorias pré-moldadas, pode ser algo muito mais simples. Principalmente durante a fase de luta, mas também em qualquer outra fase de um negócio, a boa gestão deve ser moldada em volta de uma pergunta, que embora óbvia é de suma importância para nortear os passos a serem realizados, e, portanto, deve ser sempre indagada:  “Você seria cliente da sua própria empresa? ”
 A única resposta esperada é um contundente “sim”. Se existir qualquer dúvida, hesitação ou até mesmo resposta negativa para essa pergunta é necessário reavaliar os passos e decisões tomadas e então realinhar a empresa. Para isso é importante entender os desdobramentos desse questionamento.
+
 1. A busca por um propósito:
 
       A percepção da teoria do “Golden Circle” é de extrema relevância ao se responder essa pergunta. Se a empresa tem um propósito claro para o seu empreendimento e consegue transmiti-lo na sua oferta, os clientes vão se identificar e claramente enxergar o motivo de existir da marca e o que ela pretender alcançar com aquele produto.
@@ -241,9 +242,11 @@ Esse bate-papo é essencial para que você entenda:
 – As expectativas que eles tinham com a sua oferta, e se essa expectativa foi atendida
 – Quais os principais objetivos dos seus clientes e como sua empresa ajudou ou pode ajudá-los nisso.
 Essas conversas vão garantir o entendimento do pensamento do cliente e se você tem um propósito bem claro. O constante contato com sua tribo vai ajudar a enxergar gaps dentro do negócio e oferta.
+
 3. Qualidade da oferta:
     
 Os feedbacks que os clientes dão sobre os produtos ofertados é o principal indicativo para alinhamento de estratégia. Entretanto é necessário saber filtrar esses feedbacks e perceber quais deles são realmente construtivos para o negócio e quais não se deve tentar empregar tanto esforço apenas para satisfazer todos os clientes. A solução para esse problema é colocar-se no lugar do cliente e então será possível entender o que ele precisa com mais facilidade. Portanto, a pergunta a se fazer seria “Com a qualidade atual do produto ou serviço, você seria cliente dele? “, “Será que algo pode ser feito para melhorar? “, “A qualidade do produto é facilmente percebida por meus clientes? ”.
+
 4. Valor monetário:
     
 Definir um valor monetário para a oferta é uma tarefa árdua. De um lado ele precisa se sustentar e manter a sua operação rodando, de outro ele precisa descobrir uma faixa de preço aceitável que cliente esteja disposto a pagar. A pergunta a ser feita que nortearia a ação a ser praticada é “Você iria adquirir a sua oferta pelo preço que está querendo praticar? “ Com a resposta da primeira pergunta, perguntar-se “O valor praticado é suficiente para gerar lucro? ”.
