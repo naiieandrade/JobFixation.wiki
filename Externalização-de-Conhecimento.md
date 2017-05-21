@@ -222,4 +222,27 @@ FALTA UMA IMAGEM AQUI
 
                                         Guilherme Marques
                                                              
+# WALTER
+## Você seria cliente da sua própria empresa?
+### A fase de “luta” de uma empresa pode ser caracterizada como a fase empreendedora em que o principal objetivo é alavancar a empresa. Nesse momento é comum encontramos quadros onde o empresário se vê em um dilema entre concentrar o seu foco em vender e captar receita ou pensar estrategicamente, desenhar processos e contratar as pessoas certas para ajudar. Entretanto é necessário ter a percepção de que não necessariamente essas duas opções são excludentes. Análise SWOT, SWOT cruzada, análise 5w2h, OKR, BSC e por ai vai, são, de fato, ótimos mecanismos que auxiliam a formulação de uma estratégia empreendedora capaz de otimizar resultados. Entretanto muitas vezes a busca por uma boa gestão, ao contrário do que se pensa, não se limita a conceitos e teorias pré-moldadas, pode ser algo muito mais simples. Principalmente durante a fase de luta, mas também em qualquer outra fase de um negócio, a boa gestão deve ser moldada em volta de uma pergunta, que embora óbvia é de suma importância para nortear os passos a serem realizados, e, portanto, deve ser sempre indagada:  “Você seria cliente da sua própria empresa? ”
+A única resposta esperada é um contundente “sim”. Se existir qualquer dúvida, hesitação ou até mesmo resposta negativa para essa pergunta é necessário reavaliar os passos e decisões tomadas e então realinhar a empresa. Para isso é importante entender os desdobramentos desse questionamento.
+1.	A busca por um propósito.
+
+A percepção da teoria do “Golden Circle” é de extrema relevância ao se responder essa pergunta. Se a empresa tem um propósito claro para o seu empreendimento e consegue transmiti-lo na sua oferta, os clientes vão se identificar e claramente enxergar o motivo de existir da marca e o que ela pretender alcançar com aquele produto.
+Essa identificação é importante porque o cliente vai enxergar valores pessoais dele e compará-los com os do negócio, e então optará por essa marca. Portanto a atitude é se colocar no lugar do cliente e perguntar “Eu percebo, entendo e me identifico com o propósito dessa empresa? “.
+
+2.	Atendimento ao cliente.
+Quando você começa a pensar se seria cliente do seu próprio negócio, talvez a primeira coisa que passe pela sua cabeça seja como seria um bom atendimento ao cliente.
+Mais do que ouvir reclamações ou tirar dúvidas sobre sua oferta, um bom atendimento é uma ótima oportunidade de conversar e aprender mais sobre seus clientes. O mais importante é buscar ter empatia com o cliente. A empatia vai ajudar a entender quem compra com você e o fará descobrir mais sobre a sua oferta e como ela é percebida. É preciso conversar e tentar ouvir deles as principais percepções sobre o seu negócio.
+Esse bate-papo é essencial para que você entenda:
+– As motivações que levaram seus clientes a comprar com você
+– As expectativas que eles tinham com a sua oferta, e se essa expectativa foi atendida
+– Quais os principais objetivos dos seus clientes e como sua empresa ajudou ou pode ajudá-los nisso.
+Essas conversas vão garantir o entendimento do pensamento do cliente e se você tem um propósito bem claro. O constante contato com sua tribo vai ajudar a enxergar gaps dentro do negócio e oferta.
+3.	Qualidade da oferta.
+       Os feedbacks que os clientes dão sobre os produtos ofertados é o principal indicativo para alinhamento de estratégia. Entretanto é necessário saber filtrar esses feedbacks e perceber quais deles são realmente construtivos para o negócio e quais não se deve tentar empregar tanto esforço apenas para satisfazer todos os clientes. A solução para esse problema é colocar-se no lugar do cliente e então será possível entender o que ele precisa com mais facilidade. Portanto, a pergunta a se fazer seria “Com a qualidade atual do produto ou serviço, você seria cliente dele? “, “Será que algo pode ser feito para melhorar? “, “A qualidade do produto é facilmente percebida por meus clientes? ”.
+4.	Valor monetário
+Definir um valor monetário para a oferta é uma tarefa árdua. De um lado ele precisa se sustentar e manter a sua operação rodando, de outro ele precisa descobrir uma faixa de preço aceitável que cliente esteja disposto a pagar. A pergunta a ser feita que nortearia a ação a ser praticada é “Você iria adquirir a sua oferta pelo preço que está querendo praticar? “ Com a resposta da primeira pergunta, perguntar-se “O valor praticado é suficiente para gerar lucro? ”.
+A questão é que, questionar, se colocando no lugar de cliente do produto ou serviço, também se trata de uma forma de alinhar a estratégia de forma mais simples e direta, por proporcionar perceber os pontos de melhoria a serem analisados. Podendo assim equilibrar a quantidade de energia despendida em captar receitas e cuidar do planejamento estratégico da empresa. Portanto, esse questionamento deve ser sempre feito. Mesmo após a consolidação da empresa. Pensar como cliente do próprio negócio ajuda a buscar sempre a melhora da oferta, além de realinhar a empresa caso essa se perca em meio aos inúmeros obstáculos encontrados no mundo da gestão.
+Fonte: http://blog.luz.vc/tendencias/voce-seria-cliente-da-sua-propria-empresa/
 
