@@ -212,9 +212,8 @@ O mapeamento  constitui-se  em uma linguagem  descritiva dos processos de trabal
 ### Fluxograma  – Avaliação do impacto concorrencial de políticas públicas
  Considerando as formas como as políticas públicas podem afetar a concorrência  a avaliação do impacto concorrencial dessas políticas, em especial em seus instrumentos de implementação pode ser estruturada segundo uma sequência de etapas, conforme demonstrado no Fluxograma:
 
- 
-         
-
+  
+FALTA UMA IMAGEM AQUI
 
 
 
