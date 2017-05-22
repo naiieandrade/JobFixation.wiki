@@ -10,7 +10,7 @@ Bem vindo à Wiki do Job Fixation da área mais linda da <a href="https://www.pr
 
 | Nome |   E-mail  |   Github  |  
 |---|---|--- |
-|Ana Carolina|ana.carolina@projetosintegrada.com.br|[@carol]()|  
-|Pedro Henrique|pedro.britto@projetosintegrada.com.br|[@ph]()|  
+|Ana Carolina|ana.carolina@projetosintegrada.com.br|[@AnaCarolinaLima](https://github.com/AnaCarolinaLima)|  
+|Pedro Henrique|pedro.britto@projetosintegrada.com.br|[@pedrobrtt](https://github.com/pedrobrtt)|  
 |Naiara Andrade|naiara.andrade@projetosintegrada.com.br|[@naiieandrade](https://github.com/naiieandrade)|   
-|Stephanie Tábata |stephanie.tabata@projetosintegrada.com.br|[@Stee]()| 
+|Stephanie Tábata |stephanie.tabata@projetosintegrada.com.br|[@Stabatah](https://github.com/Stabatah)| 
