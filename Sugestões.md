@@ -8,5 +8,4 @@
 
 [Kanban 101: How to Use Kanban Boards to Manage Your Next Project](https://zapier.com/learn/project-management/kanban-board/)
 
-
-[yuoyjityuit5y]()
+[Markdown GitHub](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
